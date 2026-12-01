@@ -36,6 +36,7 @@ python -m pytest -q           # testlarni ishga tushirish
 ## Hujjatlar
 
 - [Loyiha xartiyasi](docs/project-charter.md)
+- [US-01: Navbat raqamini olish spetsifikatsiyasi](docs/navbat-olish.md)
 - [Sprint 1 rejasi](https://github.com/Guljamol2027/elektron-navbat-tizimi/milestone/1)
 
 ## Jamoa

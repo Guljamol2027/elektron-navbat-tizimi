@@ -1,0 +1,27 @@
+# Python vaqtinchalik fayllari
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual muhit
+.venv/
+venv/
+
+# Maxfiy kalitlar va sozlamalar
+.env
+*.key
+secrets.json
+config.local.*
+
+# Ma'lumotlar bazasi va loglar
+*.sqlite3
+*.db
+*.log
+
+# Muharrir va OT fayllari
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
